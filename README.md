@@ -91,12 +91,4 @@ parametrizadas desde C# y una transacción ADO.NET para el alta de equipos
 junto con sus jugadores.
 
 =================================================================
-5. INTEGRANTES
-=================================================================
 
-- Cynthia Aguero
-- Agustina Espinoza
-- Zoe Avellaneda
-- Luna Delgado
-
-=================================================================
